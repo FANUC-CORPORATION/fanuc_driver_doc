@@ -33,6 +33,15 @@ A real-time PREEMPT_RT kernel may be optionally installed, depending on applicat
 - R-50iA series
   - R-50iA
   - R-50iA Mate
+  - R-50iA Compact DC
+
+## Robot models
+
+See [the supported robot models page](supported_models.md).
+
+```{note}
+Robots not listed on the linked page are not supported by the ROS 2 driver. If you have a request for additional supported models, please contact your local FANUC sales representative.
+```
 
 ## Software Options
 

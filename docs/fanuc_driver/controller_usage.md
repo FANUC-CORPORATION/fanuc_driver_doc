@@ -47,6 +47,8 @@ This controller publishes the robot resultant force/torque at the flange and the
 ```{note}
 * Robot resultant force/torque at the flange will also be published to the topic `/force_torque_sensor_broadcaster/wrench` via the standard `force_torque_sensor_broadcaster`.
 * `force_torque_sensor_broadcaster` will also be automatically activated with both the moveit config launch and the forward command launch.
+* EMBEDDED(1) is used to read force/torque values ​​from sensors built into the CRX series robots as standard.
+* EXTERNAL(2) is used to read force/torque values ​​from force sensors such as FS-15iA. To use this setting, software options are required to connect each force sensor to the robot controller. Force sensors connected via the General-purpose force sensor interface can also be used.
 ```
 
 ## fanuc_controllers/fanuc_gpio_controller

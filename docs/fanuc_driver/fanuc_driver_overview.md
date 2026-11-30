@@ -61,6 +61,10 @@ This repository contains the FANUC hardware interface implementation, FANUC ros2
 
 - FANUC RMI controller
 
-### Starting with `ROS 2 driver v2.4.0` and `controller software V10.10/P37`
+### Starting with `ROS 2 driver v2.4.0` and `controller software V10.10/P37, V9.40/P93`
 
 - Getting payload schedule, payload value and payload compensation.
+
+### Starting with `ROS 2 driver v2.5.0` and `controller software V10.10/P33, V9.40/P90`
+
+- Supporting extended axis (integrated and/or independent) control with ROS 2 driver.

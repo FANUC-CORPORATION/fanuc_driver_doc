@@ -48,18 +48,18 @@
 
 | R-30iB Plus name | R-50iA name | URDF name |
 | --- | --- | --- |
-| M-10iD/12 | M-10/12-14D | m10_12_14d |
-| M-10iD/10L | M-10/10-16D | m10_10_16d |
-| M-10iD/16S | M-10/16-11D | m10_16_11d |
-| M-10iD/8L | M-10/8-20D | m10_8_20d |
+| M-10iD/12 (ARC Mate 100iD) | M-10/12-14D (ARC Mate/12-14D) | m10_12_14d |
+| M-10iD/10L (ARC Mate 100iD/10L) | M-10/10-16D (ARC Mate/10-16D) | m10_10_16d |
+| M-10iD/16S (ARC Mate 100iD/16S) | M-10/16-11D (ARC Mate/16-11D) | m10_16_11d |
+| M-10iD/8L (ARC Mate 100iD/8L) | M-10/8-20D (ARC Mate/8-20D) | m10_8_20d |
 
 ## M-20 series in fanuc_m20_description
 
 | R-30iB Plus name | R-50iA name | URDF name |
 | --- | --- | --- |
-| M-20iD/25 | M-20/25-18D | m20_25_18d |
-| M-20iD/35 | M-20/35-18D | m20_35_18d |
-| M-20iD/12L | M-20/12-23D | m20_12_23d |
+| M-20iD/25 (ARC Mate 120iD) | M-20/25-18D (ARC Mate/25-18D) | m20_25_18d |
+| M-20iD/35 (ARC Mate 120iD/35) | M-20/35-18D (ARC Mate/35-18D) | m20_35_18d |
+| M-20iD/12L (ARC Mate 120iD/12L) | M-20/12-23D (ARC Mate/12-23D) | m20_12_23d |
 
 ## M-710 series in fanuc_m710_description
 
